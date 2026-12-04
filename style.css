@@ -370,3 +370,85 @@ body {
     font-size: 38px;
   }
 }
+/* About page */
+.about-page {
+  min-height: 75vh;
+  display: grid;
+  place-items: center;
+  padding: 60px 8%;
+  background: #f7eee3;
+}
+
+.about-card {
+  max-width: 720px;
+  padding: 45px;
+  border-radius: 12px;
+  background: #fffdf9;
+  box-shadow: 0 8px 24px #40372f12;
+}
+
+.about-card h1 {
+  margin: 12px 0 20px;
+  color: #40372f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 42px;
+  font-weight: normal;
+}
+
+.about-card p:not(.eyebrow) {
+  color: #655a51;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .about-card {
+    padding: 28px 22px;
+  }
+
+  .about-card h1 {
+    font-size: 34px;
+  }
+}
+
+/* contact page */
+.contact-page {
+  min-height: 75vh;
+  display: grid;
+  place-items: center;
+  padding: 60px 8%;
+  background: #f7eee3;
+}
+
+.contact-card {
+  width: min(100%, 650px);
+  padding: 45px;
+  border-radius: 12px;
+  background: #fffdf9;
+  box-shadow: 0 8px 24px #40372f12;
+  text-align: center;
+}
+
+.contact-card h1 {
+  margin: 12px 0;
+  color: #40372f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 42px;
+  font-weight: normal;
+}
+
+.contact-card > p:not(.eyebrow) {
+  color: #655a51;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .contact-card {
+    padding: 30px 22px;
+  }
+
+  .contact-card h1 {
+    font-size: 34px;
+  }
+}
