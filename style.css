@@ -112,6 +112,14 @@ body {
   transform: translateY(-2px);
   background-color: #40594e;
 }
+.welcome-note {
+  margin-top: 22px;
+  color: #526f62;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  font-style: italic;
+}
+
 
 /* Featured artwork */
 .featured-art {
@@ -450,5 +458,119 @@ body {
 
   .contact-card h1 {
     font-size: 34px;
+  }
+}
+/* seconf section home page */
+
+.art-types {
+  padding: 65px 8%;
+  background: #fffdf9;
+  text-align: center;
+}
+
+.art-types h2 {
+  margin: 10px 0 32px;
+  color: #40372f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 36px;
+  font-weight: normal;
+}
+
+.art-types-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  
+}
+
+.art-type-card {
+  padding: 28px 20px;
+  border-radius: 10px;
+  background: #f7eee3;
+  
+}
+
+.art-type-card:hover {
+  padding: 28px 20px;
+  border-radius: 10px;
+  background: #f7eee3;
+  transform: scale3d(1.20,1.20,1);
+  transition: 1s;
+  
+}
+
+.art-type-symbol {
+  color: #bd7055;
+  font-size: 30px;
+}
+
+.art-type-card h3 {
+  margin: 12px 0 8px;
+  color: #40372f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+  font-weight: normal;
+}
+
+.art-type-card p {
+  margin: 0;
+  color: #655a51;
+  line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+  .art-types-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* third sec homepage */
+.featured-collage-section {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 55px;
+  padding: 70px 8%;
+  background: #f7eee3;
+}
+
+.collage-visual img {
+  display: block;
+  width: 500px;
+  max-width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px #0002;
+  transform: rotate(-2deg);
+  padding: 10px;
+  
+}
+
+
+
+.collage-copy {
+  max-width: 440px;
+}
+
+.collage-copy h2 {
+  margin: 12px 0;
+  color: #40372f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: normal;
+}
+
+.collage-copy > p:not(.eyebrow) {
+  color: #655a51;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+@media (max-width: 750px) {
+  .featured-collage-section {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 50px 7%;
   }
 }
