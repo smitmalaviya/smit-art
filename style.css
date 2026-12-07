@@ -534,7 +534,8 @@ body {
   height: auto;
   border-radius: 8px;
   box-shadow: 0 8px 24px #0002;
-  transform: rotate(2deg);
+  transform: rotate(-2deg);
+  padding: 10px;
 }
 
 .collage-copy {
