@@ -581,6 +581,6 @@ body {
 
 /*space between back and next page  */
 .space-between{
-    display: flex;
-    gap: 20px;
+    display: inline-block;
+    gap: 25px;
 }
