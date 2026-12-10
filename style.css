@@ -580,7 +580,7 @@ body {
 }
 
 /*space between back and next page  */
-.space-between {
+.space-between{
     display: flex;
     gap: 20px;
 }
