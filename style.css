@@ -578,3 +578,9 @@ body {
     transform: none;
   }
 }
+
+/*space between back and next page  */
+.space-between {
+    display: flex;
+    gap: 20px;
+}
