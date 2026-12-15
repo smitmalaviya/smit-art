@@ -112,6 +112,7 @@ body {
   transform: translateY(-2px);
   background-color: #40594e;
 }
+
 .welcome-note {
   margin-top: 22px;
   color: #526f62;
@@ -120,6 +121,51 @@ body {
   font-style: italic;
 }
 
+/* Welcome note animation */
+
+
+.welcome-note {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 0;
+  animation: typing 5s steps(35, end) forwards;
+}
+
+/* Typing effect */
+@keyframes typing {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 35ch;
+  }
+}
+
+/* Golden sparkle */
+.spark {
+  display: inline-block;
+  color: #d6ad60;
+  opacity: 0;
+  margin-left: 4px;
+  animation: sparkle 1.8s ease-in-out infinite;
+  animation-delay: 4s;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0.5;
+    transform: scale(0.8) rotate(0deg);
+    text-shadow: 0 0 3px #d6ad60;
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.3) rotate(45deg);
+    text-shadow: 0 0 12px #e8c77d;
+  }
+}
 
 /* Featured artwork */
 .featured-art {
@@ -139,6 +185,26 @@ body {
   border-radius: 2px;
   object-fit: cover;
   /* justify-content: center; */
+}
+/* Featured artwork - 3D entrance */
+.main-gallery-image {
+  opacity: 0;
+  transform: perspective(1000px) rotateY(-25deg) scale(0.85);
+
+  transform-origin: center;
+  animation: artReveal 2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+@keyframes artReveal {
+  0% {
+    opacity: 0;
+    transform: perspective(1000px) rotateY(-25deg) scale(0.85);
+  }
+
+  100% {
+    opacity: 1;
+    transform: perspective(1000px) rotateY(0deg) scale(1);
+  }
 }
 
 .featured-art figcaption {
@@ -341,7 +407,7 @@ body {
 }
 
 .artwork-image:hover {
-  transform: scale3d(1.10,1.10,1);
+  transform: scale3d(1.10, 1.10, 1);
   transition: 2s;
 }
 
@@ -378,6 +444,7 @@ body {
     font-size: 38px;
   }
 }
+
 /* About page */
 .about-page {
   min-height: 75vh;
@@ -445,7 +512,7 @@ body {
   font-weight: normal;
 }
 
-.contact-card > p:not(.eyebrow) {
+.contact-card>p:not(.eyebrow) {
   color: #655a51;
   font-size: 17px;
   line-height: 1.8;
@@ -460,12 +527,16 @@ body {
     font-size: 34px;
   }
 }
+
 /* Second section */
 .art-types {
-  width: 100%;
   padding: 65px 8%;
-  background: #fffdf9;
+  background:
+    linear-gradient(rgba(250, 248, 240, 0.35), rgba(250, 248, 240, 0.35)),
+    url("images/bg.jpeg") center / cover no-repeat;
+  ;
   text-align: center;
+
 }
 
 .art-types h2 {
@@ -550,7 +621,7 @@ body {
   font-weight: normal;
 }
 
-.collage-copy > p:not(.eyebrow) {
+.collage-copy>p:not(.eyebrow) {
   color: #655a51;
   font-size: 17px;
   line-height: 1.8;
@@ -580,7 +651,9 @@ body {
 }
 
 /*space between back and next page  */
-.space-between{
-    display: flex;
-    gap: 25px;
+.space-between {
+  display: flex;
+  gap: 25px;
 }
+
+/* img  */
