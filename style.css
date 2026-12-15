@@ -113,22 +113,19 @@ body {
   background-color: #40594e;
 }
 
+
 .welcome-note {
   margin-top: 22px;
   color: #526f62;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 18px;
   font-style: italic;
-}
 
-/* Welcome note animation */
-
-
-.welcome-note {
   display: inline-block;
   overflow: hidden;
   white-space: nowrap;
   width: 0;
+  max-width: 100%;
   animation: typing 5s steps(35, end) forwards;
 }
 
@@ -139,7 +136,7 @@ body {
   }
 
   to {
-    width: 35ch;
+    width: min(35ch, 100%);
   }
 }
 
@@ -166,6 +163,14 @@ body {
     text-shadow: 0 0 12px #e8c77d;
   }
 }
+
+/* Mobile adjustment */
+@media (max-width: 600px) {
+  .welcome-note {
+    font-size: 14px;
+  }
+}
+
 
 /* Featured artwork */
 .featured-art {
