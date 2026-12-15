@@ -136,7 +136,7 @@ body {
   }
 
   to {
-    width: min(30ch, 100%);
+    width: min(35ch, 100%);
   }
 }
 
