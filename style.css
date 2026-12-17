@@ -699,9 +699,61 @@ body {
 }
 
 .contact-highlight {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     color: #9872a5;
     font-style: italic;
+    white-space: nowrap;
 }
+
+.typing-hello {
+    display: inline-block;
+    white-space: nowrap;
+    overflow: hidden;
+    width: 9ch;
+    animation: typingHello 3s steps(9, end) infinite;
+}
+
+.waving-hand {
+    flex-shrink: 0;
+    display: inline-block;
+    transform-origin: 70% 70%;
+    animation: waveHand 1.5s ease-in-out infinite;
+}
+
+@keyframes typingHello {
+    0%, 10% {
+        width: 0;
+    }
+
+    65%, 80% {
+        width: 8ch;
+    }
+
+    100% {
+        width: 0;
+    }
+}
+
+@keyframes waveHand {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(20deg);
+    }
+
+    50% {
+        transform: rotate(-15deg);
+    }
+
+    75% {
+        transform: rotate(15deg);
+    }
+}
+
 
 .contact-sparkle {
     display: inline-block;
