@@ -1,104 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Gallery | Smit Art</title>
-  <link rel="icon" type="image/png" href="https://smitmalaviya.github.io/smit-art/favicon.png">
+  <meta name="description" content="Explore original drawings, paintings and creative artwork by Smit Malaviya.">
+  <meta name="author" content="Smit Malaviya">
+  <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="stylesheet" href="style.css">
+  <script src="gallery.js" defer></script>
 </head>
+
 <body>
 
+  <!-- Navigation -->
   <nav class="navbar">
     <a class="logo" href="index.html">
       <span class="logo-symbol" aria-hidden="true">✦</span>
-      <span>Art,from my point of view!</span>
+      <span>Art, But Make It Mine!</span>
     </a>
 
     <ul class="nav-links">
-       <li><a href="index.html">Home</a></li>
+      <li><a href="index.html">Home</a></li>
       <li><a href="gallery.html">Gallery</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
   </nav>
 
+  <!-- Gallery -->
   <main class="gallery-page">
+
     <header class="gallery-heading">
       <p class="eyebrow">A COLLECTION OF MY WORK</p>
+
       <h1>My Gallery</h1>
-      <p>Drawings, paintings, and little moments I wanted to keep.</p>
-      <p><strong>Tap or click an artwork to see its full story ✦</strong><p>
+
+      <p class="gallery-subtitle">
+        Drawings, paintings, and little moments I wanted to keep.
+      </p>
+
+      <p class="gallery-instruction">
+        Explore each piece and discover its story <span>✦</span>
+      </p>
     </header>
 
-    <section class="art-grid" aria-label="Artwork">
-      <figure class="art-card">
-        <a href="https://smitmalaviya.github.io/smit-art/img1_info.html">
-        <img src="https://smitmalaviya.github.io/smit-art/Lord_Rama.jpeg" alt="A Pencil Colour work">
+    <div class="gallery-filters">
+
+      <button class="filter-btn active" data-filter="all">
+        All
+      </button>
+
+      <button class="filter-btn" data-filter="colour pencil">
+        Colour Pencil
+      </button>
+
+      <button class="filter-btn" data-filter="pencil charcoal">
+        Pencil Charcoal
+      </button>
+
+      <button class="filter-btn" data-filter="acrylic">
+        Acrylic
+      </button>
+
+    </div>
+
+    <!-- Artwork Grid -->
+    <section class="art-grid" id="artGrid" aria-label="My artwork">
+
+      <!-- Lord Rama -->
+      <figure class="art-card" data-title="Lord Rama" data-medium="Pencil Colour">
+        <a href="img1_info.html" class="art-image-link">
+          <div class="art-image-frame">
+            <img src="images/Lord_Rama.jpeg" alt="Lord Rama artwork">
+          </div>
         </a>
+
         <figcaption>
-          <strong>Lord Rama</strong>
-          <span>Pencilcolour'26 </span>          
+          <div>
+            <h2>Lord Rama</h2>
+            <p>COLOUR PENCIL'26</p>
+          </div>
+
+          <span class="art-arrow" aria-hidden="true">↗</span>
         </figcaption>
       </figure>
 
-      <figure class="art-card">
-        <a href="https://smitmalaviya.github.io/smit-art/img2_info.html">
-        <img src="https://smitmalaviya.github.io/smit-art/parrots.jpeg" alt="A Pencil Colour work">
+      <!-- Parrots -->
+      <figure class="art-card" data-title="Parrots" data-medium="Pencil Colour">
+
+        <a href="img2_info.html" class="art-image-link">
+          <div class="art-image-frame">
+            <img src="images/parrots.jpeg" alt="Colourful parrot artwork">
+          </div>
         </a>
+
         <figcaption>
-          <strong>Colourful Parrot</strong>
-          <span>Pencilcolour'23 </span>
+          <div>
+            <h2>Colourful Parrot</h2>
+            <p>COLOUR PENCIL'23</p>
+          </div>
+          <span class="art-arrow" aria-hidden="true">↗</span>
         </figcaption>
+
       </figure>
 
-      <figure class="art-card">
-        <a href="https://smitmalaviya.github.io/smit-art/img3_info.html">
-        <img src="https://smitmalaviya.github.io/smit-art/elephant.jpeg" alt="Charcoal work">
+      <!-- Elephant -->
+      <figure class="art-card" data-title="Elephant" data-medium="Pencil Charcoal">
+
+        <a href="img3_info.html" class="art-image-link">
+          <div class="art-image-frame">
+            <img src="images/elephant.jpeg" alt="Elephant pencil and charcoal artwork">
+          </div>
         </a>
-        
+
         <figcaption>
-          <strong>The Gentle Giant</strong>
-          <span>Charcoal'23</span>
+          <div>
+            <h2>The Gentle Giant</h2>
+            <p>PENCIL CHARCOAL'23</p>
+          </div>
+          <span class="art-arrow" aria-hidden="true">↗</span>
         </figcaption>
+
       </figure>
 
-      <figure class="art-card">
-        <img src="" alt="Adding drawing/painting soon">
+      <!-- ranveer singh-->
+      <figure class="art-card" data-title="Ranveer Singh" data-medium="Pencil Charcoal">
+
+        <a href="img4_info.html" class="art-image-link">
+          <div class="art-image-frame">
+            <img src="images/rs.jpeg" alt="Ranveer Singh pencil and charcoal artwork">
+          </div>
+        </a>
+
         <figcaption>
-          <strong></strong>
-          <span></span>
+          <div>
+            <h2>Ranveer Singh</h2>
+            <p>PENCIL CHARCOAL'23</p>
+          </div>
+          <span class="art-arrow" aria-hidden="true">↗</span>
         </figcaption>
+
       </figure>
 
-      <figure class="art-card">
-        <img src="" alt="Adding drawing/painting soon">
-        <figcaption>
-          <strong></strong>
-          <span></span>
-        </figcaption>
-      </figure>
 
-      <figure class="art-card">
-        <img src="" alt="Adding drawing/painting soon">
-        <figcaption>
-          <strong></strong>
-          <span></span>
-        </figcaption>
-      </figure>
     </section>
+
   </main>
- <footer class="site-footer">
-  <p class="footer-message">Thanks for taking a little trip through my gallery ✦</p>
 
-  <nav class="footer-links" aria-label="Footer navigation">  
-      <a href=""https://smitmalaviya.github.io/smit-art/index.html">Home</a>
-    <a href="https://smitmalaviya.github.io/smit-art/gallery.html">Gallery</a>
-    <a href="https://smitmalaviya.github.io/smit-art/about.html">About</a>
-    <a href="https://smitmalaviya.github.io/smit-art/contact.html">Contact</a>
-  </nav>
+  <!-- Footer -->
+  <footer class="site-footer">
 
-  <p class="footer-credit">© 2026 Smit Malaviya</p>
-</footer>
+    <p class="footer-message">
+      Thanks for taking a little trip through my gallery ✦
+    </p>
+
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <p class="footer-credit">© 2026 Smit Malaviya</p>
+
+  </footer>
+
 </body>
+
 </html>
